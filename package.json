@@ -155,7 +155,7 @@
     "malilion-ui-mcp": "./mcp/server.mjs"
   },
   "overrides": {
-    "minimatch": "^11.0.11",
+    "minimatch": "^11.0.31",
     "glob": "^14.0.6"
   }
 }
